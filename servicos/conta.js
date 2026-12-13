@@ -18,5 +18,5 @@ export function entrar(email, password) {
     tags: { rota: 'POST /auth/login' },
   });
   check(res, { 'login: status 200': (r) => r.status === 200 });
-    return res.json('token');
+    return res.status === 200 ? res.json('token') : null;
 }
