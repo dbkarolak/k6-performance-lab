@@ -1,0 +1,7 @@
+[
+  { "termo": "notebook", "categoria": "Electronics" },
+  { "termo": "keyboard", "categoria": "Gaming" },
+  { "termo": "camera", "categoria": "Audio" },
+  { "termo": "shoes", "categoria": "Fashion" },
+  { "termo": "monitor", "categoria": "Books" }
+]
