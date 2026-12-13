@@ -16,7 +16,7 @@ export function pesquisar(termo) {
   });
   check(res, {
     'pesquisa: status 200': (r) => r.status === 200,
-    'pesquisa: encontrou produtos': (r) => r.json('total') > 0,
+    'pesquisa: encontrou produtos': (r) => r.status === 200 && r.json('total') > 0,
   });
   tempoPesquisa.add(res.timings.duration);
 }
