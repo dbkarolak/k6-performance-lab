@@ -1,6 +1,6 @@
 import { VUS } from '../config/variaveis.js';
 import { limites } from '../config/limites.js';
-import { percorrerLoja, prepararLoja } from '../suporte/jornada.js';
+import { percorrerLoja, prepararLoja } from '../suporte/cliente.js';
 
 export const options = {
   scenarios: {

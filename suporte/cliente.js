@@ -6,7 +6,7 @@ import { criarProduto, listarProdutos, pesquisar } from '../servicos/vitrine.js'
 import { colocarNoCarrinho, fecharPedido, meusPedidos } from '../servicos/checkout.js';
 import { novoCliente } from './gerador.js';
 
-const termos = new SharedArray('termos', () => JSON.parse(open('./massa/termos.json')));
+const termos = new SharedArray('termos', () => JSON.parse(open('../massa/termos.json')));
 
 function pausa() {
   sleep(1 + Math.random());
