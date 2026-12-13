@@ -1,6 +1,6 @@
 import { TAXA } from '../config/variaveis.js';
 import { limites } from '../config/limites.js';
-import { percorrerLoja, prepararLoja } from '../suporte/gerador.js';
+import { percorrerLoja, prepararLoja } from '../suporte/cliente.js';
 
 export const options = {
   scenarios: {
@@ -8,8 +8,8 @@ export const options = {
       executor: 'ramping-arrival-rate',
       startRate: 0,
       timeUnit: '1s',
-      preAllocatedVUs: 5,
-      maxVUs: 10,
+      preAllocatedVUs: 100,
+      maxVUs: 200,
       stages: [
         { duration: '30s', target: TAXA }, // Aumento gradual da carga / ramp-up
         { duration: '1m', target: TAXA }, // Manutenção da carga / plato
