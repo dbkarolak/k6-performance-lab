@@ -221,12 +221,3 @@ causadas por requisições inválidas do teste. A latência e os erros aumentam 
 certos patamares, o que mostra que a degradação é causada pela carga.
 
 ---
-
-## Erros encontrados e corrigidos durante o desenvolvimento
-
-O histórico completo está no `git log`. Os principais:
-
-- O caminho do `open()` da massa de dados era relativo ao arquivo errado (`./massa` em vez de `../massa`).
-- O token era lido do campo `accessToken`, mas a API devolve `token`, o que gerava 401 no carrinho e nos pedidos.
-- O modelo aberto tinha poucos VUs (`preAllocatedVUs: 5`, `maxVUs: 10`) e descartava jornadas (`dropped_iterations`).
-- O check da pesquisa lançava exceção quando a requisição falhava sem resposta. Foi protegido com `r.status === 200 &&`.
