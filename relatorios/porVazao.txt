@@ -1,0 +1,505 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: simulacoes/porVazao.js
+ web dashboard: http://127.0.0.1:5665
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 200 max VUs, 2m30s max duration (incl. graceful stop):
+              * vazao: Up to 10.00 iterations/s for 2m0s over 3 stages (maxVUs: 100-200, gracefulStop: 30s)
+
+
+running (0m01.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+vazao   [   1% ] 000/100 VUs  0m00.9s/2m0s  00.41 iters/s
+
+running (0m02.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+vazao   [   2% ] 000/100 VUs  0m01.9s/2m0s  00.41 iters/s
+
+running (0m03.0s), 001/100 VUs, 0 complete and 0 interrupted iterations
+vazao   [   2% ] 001/100 VUs  0m02.9s/2m0s  00.99 iters/s
+
+running (0m04.0s), 002/100 VUs, 0 complete and 0 interrupted iterations
+vazao   [   3% ] 002/100 VUs  0m03.9s/2m0s  01.28 iters/s
+
+running (0m05.0s), 004/100 VUs, 0 complete and 0 interrupted iterations
+vazao   [   4% ] 004/100 VUs  0m04.9s/2m0s  01.73 iters/s
+
+running (0m06.0s), 005/100 VUs, 0 complete and 0 interrupted iterations
+vazao   [   5% ] 005/100 VUs  0m05.9s/2m0s  01.91 iters/s
+
+running (0m07.0s), 007/100 VUs, 0 complete and 0 interrupted iterations
+vazao   [   6% ] 007/100 VUs  0m06.9s/2m0s  02.23 iters/s
+
+running (0m08.0s), 010/100 VUs, 0 complete and 0 interrupted iterations
+vazao   [   7% ] 010/100 VUs  0m07.9s/2m0s  02.65 iters/s
+
+running (0m09.0s), 013/100 VUs, 0 complete and 0 interrupted iterations
+vazao   [   7% ] 013/100 VUs  0m08.9s/2m0s  03.00 iters/s
+
+running (0m10.0s), 014/100 VUs, 2 complete and 0 interrupted iterations
+vazao   [   8% ] 014/100 VUs  0m09.9s/2m0s  03.32 iters/s
+
+running (0m11.0s), 015/100 VUs, 4 complete and 0 interrupted iterations
+vazao   [   9% ] 015/100 VUs  0m10.9s/2m0s  03.61 iters/s
+
+running (0m12.0s), 017/100 VUs, 6 complete and 0 interrupted iterations
+vazao   [  10% ] 017/100 VUs  0m11.9s/2m0s  03.96 iters/s
+
+running (0m13.0s), 020/100 VUs, 7 complete and 0 interrupted iterations
+vazao   [  11% ] 020/100 VUs  0m12.9s/2m0s  04.28 iters/s
+
+running (0m14.0s), 023/100 VUs, 9 complete and 0 interrupted iterations
+vazao   [  12% ] 023/100 VUs  0m13.9s/2m0s  04.65 iters/s
+
+running (0m15.0s), 025/100 VUs, 12 complete and 0 interrupted iterations
+vazao   [  12% ] 025/100 VUs  0m14.9s/2m0s  05.00 iters/s
+
+running (0m16.0s), 026/100 VUs, 16 complete and 0 interrupted iterations
+vazao   [  13% ] 026/100 VUs  0m15.9s/2m0s  05.32 iters/s
+
+running (0m17.0s), 030/100 VUs, 17 complete and 0 interrupted iterations
+vazao   [  14% ] 030/100 VUs  0m16.9s/2m0s  05.63 iters/s
+
+running (0m18.0s), 030/100 VUs, 23 complete and 0 interrupted iterations
+vazao   [  15% ] 030/100 VUs  0m17.9s/2m0s  05.97 iters/s
+
+running (0m19.0s), 034/100 VUs, 25 complete and 0 interrupted iterations
+vazao   [  16% ] 034/100 VUs  0m18.9s/2m0s  06.30 iters/s
+
+running (0m20.0s), 035/100 VUs, 31 complete and 0 interrupted iterations
+vazao   [  17% ] 035/100 VUs  0m19.9s/2m0s  06.66 iters/s
+
+running (0m21.0s), 034/100 VUs, 38 complete and 0 interrupted iterations
+vazao   [  17% ] 034/100 VUs  0m20.9s/2m0s  06.95 iters/s
+
+running (0m22.0s), 038/100 VUs, 41 complete and 0 interrupted iterations
+vazao   [  18% ] 038/100 VUs  0m21.9s/2m0s  07.28 iters/s
+
+running (0m23.0s), 042/100 VUs, 45 complete and 0 interrupted iterations
+vazao   [  19% ] 042/100 VUs  0m22.9s/2m0s  07.64 iters/s
+
+running (0m24.0s), 044/100 VUs, 51 complete and 0 interrupted iterations
+vazao   [  20% ] 044/100 VUs  0m23.9s/2m0s  07.98 iters/s
+
+running (0m25.0s), 047/100 VUs, 56 complete and 0 interrupted iterations
+vazao   [  21% ] 047/100 VUs  0m24.9s/2m0s  08.31 iters/s
+
+running (0m26.0s), 051/100 VUs, 60 complete and 0 interrupted iterations
+vazao   [  22% ] 051/100 VUs  0m25.9s/2m0s  08.62 iters/s
+
+running (0m27.0s), 052/100 VUs, 68 complete and 0 interrupted iterations
+vazao   [  22% ] 052/100 VUs  0m26.9s/2m0s  08.96 iters/s
+
+running (0m28.0s), 055/100 VUs, 74 complete and 0 interrupted iterations
+vazao   [  23% ] 055/100 VUs  0m27.9s/2m0s  09.29 iters/s
+
+running (0m29.0s), 056/100 VUs, 83 complete and 0 interrupted iterations
+vazao   [  24% ] 056/100 VUs  0m28.9s/2m0s  09.64 iters/s
+
+running (0m30.0s), 056/100 VUs, 93 complete and 0 interrupted iterations
+vazao   [  25% ] 056/100 VUs  0m29.9s/2m0s  09.98 iters/s
+
+running (0m31.0s), 060/100 VUs, 99 complete and 0 interrupted iterations
+vazao   [  26% ] 060/100 VUs  0m30.9s/2m0s  10.00 iters/s
+
+running (0m32.0s), 066/100 VUs, 103 complete and 0 interrupted iterations
+vazao   [  27% ] 066/100 VUs  0m31.9s/2m0s  10.00 iters/s
+
+running (0m33.0s), 068/100 VUs, 111 complete and 0 interrupted iterations
+vazao   [  27% ] 068/100 VUs  0m32.9s/2m0s  10.00 iters/s
+
+running (0m34.0s), 072/100 VUs, 117 complete and 0 interrupted iterations
+vazao   [  28% ] 072/100 VUs  0m33.9s/2m0s  10.00 iters/s
+
+running (0m35.0s), 077/100 VUs, 122 complete and 0 interrupted iterations
+vazao   [  29% ] 077/100 VUs  0m34.9s/2m0s  10.00 iters/s
+
+running (0m36.0s), 075/100 VUs, 134 complete and 0 interrupted iterations
+vazao   [  30% ] 075/100 VUs  0m35.9s/2m0s  10.00 iters/s
+
+running (0m37.0s), 074/100 VUs, 145 complete and 0 interrupted iterations
+vazao   [  31% ] 074/100 VUs  0m36.9s/2m0s  10.00 iters/s
+
+running (0m38.0s), 078/100 VUs, 151 complete and 0 interrupted iterations
+vazao   [  32% ] 078/100 VUs  0m37.9s/2m0s  10.00 iters/s
+
+running (0m39.0s), 070/100 VUs, 169 complete and 0 interrupted iterations
+vazao   [  32% ] 070/100 VUs  0m38.9s/2m0s  10.00 iters/s
+
+running (0m40.0s), 074/100 VUs, 175 complete and 0 interrupted iterations
+vazao   [  33% ] 074/100 VUs  0m39.9s/2m0s  10.00 iters/s
+
+running (0m41.0s), 079/100 VUs, 179 complete and 0 interrupted iterations
+vazao   [  34% ] 079/100 VUs  0m40.9s/2m0s  10.00 iters/s
+
+running (0m42.0s), 088/100 VUs, 181 complete and 0 interrupted iterations
+vazao   [  35% ] 088/100 VUs  0m41.9s/2m0s  10.00 iters/s
+
+running (0m43.0s), 080/100 VUs, 199 complete and 0 interrupted iterations
+vazao   [  36% ] 080/100 VUs  0m42.9s/2m0s  10.00 iters/s
+
+running (0m44.0s), 082/100 VUs, 207 complete and 0 interrupted iterations
+vazao   [  37% ] 082/100 VUs  0m43.9s/2m0s  10.00 iters/s
+
+running (0m45.0s), 080/100 VUs, 219 complete and 0 interrupted iterations
+vazao   [  37% ] 080/100 VUs  0m44.9s/2m0s  10.00 iters/s
+
+running (0m46.0s), 082/100 VUs, 227 complete and 0 interrupted iterations
+vazao   [  38% ] 082/100 VUs  0m45.9s/2m0s  10.00 iters/s
+
+running (0m47.0s), 083/100 VUs, 236 complete and 0 interrupted iterations
+vazao   [  39% ] 083/100 VUs  0m46.9s/2m0s  10.00 iters/s
+
+running (0m48.0s), 089/100 VUs, 240 complete and 0 interrupted iterations
+vazao   [  40% ] 089/100 VUs  0m47.9s/2m0s  10.00 iters/s
+
+running (0m49.0s), 089/100 VUs, 250 complete and 0 interrupted iterations
+vazao   [  41% ] 089/100 VUs  0m48.9s/2m0s  10.00 iters/s
+
+running (0m50.0s), 086/100 VUs, 263 complete and 0 interrupted iterations
+vazao   [  42% ] 086/100 VUs  0m49.9s/2m0s  10.00 iters/s
+
+running (0m51.0s), 079/100 VUs, 280 complete and 0 interrupted iterations
+vazao   [  42% ] 079/100 VUs  0m50.9s/2m0s  10.00 iters/s
+
+running (0m52.0s), 084/100 VUs, 285 complete and 0 interrupted iterations
+vazao   [  43% ] 084/100 VUs  0m51.9s/2m0s  10.00 iters/s
+
+running (0m53.0s), 086/100 VUs, 293 complete and 0 interrupted iterations
+vazao   [  44% ] 086/100 VUs  0m52.9s/2m0s  10.00 iters/s
+
+running (0m54.0s), 086/100 VUs, 303 complete and 0 interrupted iterations
+vazao   [  45% ] 086/100 VUs  0m53.9s/2m0s  10.00 iters/s
+
+running (0m55.0s), 086/100 VUs, 313 complete and 0 interrupted iterations
+vazao   [  46% ] 086/100 VUs  0m54.9s/2m0s  10.00 iters/s
+
+running (0m56.0s), 091/100 VUs, 318 complete and 0 interrupted iterations
+vazao   [  47% ] 091/100 VUs  0m55.9s/2m0s  10.00 iters/s
+
+running (0m57.0s), 092/100 VUs, 327 complete and 0 interrupted iterations
+vazao   [  47% ] 092/100 VUs  0m56.9s/2m0s  10.00 iters/s
+
+running (0m58.0s), 087/100 VUs, 342 complete and 0 interrupted iterations
+vazao   [  48% ] 087/100 VUs  0m57.9s/2m0s  10.00 iters/s
+
+running (0m59.0s), 083/100 VUs, 356 complete and 0 interrupted iterations
+vazao   [  49% ] 083/100 VUs  0m58.9s/2m0s  10.00 iters/s
+
+running (1m00.0s), 090/100 VUs, 359 complete and 0 interrupted iterations
+vazao   [  50% ] 090/100 VUs  0m59.9s/2m0s  10.00 iters/s
+
+running (1m01.0s), 090/100 VUs, 369 complete and 0 interrupted iterations
+vazao   [  51% ] 090/100 VUs  1m00.9s/2m0s  10.00 iters/s
+
+running (1m02.0s), 088/100 VUs, 381 complete and 0 interrupted iterations
+vazao   [  52% ] 088/100 VUs  1m01.9s/2m0s  10.00 iters/s
+
+running (1m03.0s), 092/100 VUs, 387 complete and 0 interrupted iterations
+vazao   [  52% ] 092/100 VUs  1m02.9s/2m0s  10.00 iters/s
+
+running (1m04.0s), 088/100 VUs, 401 complete and 0 interrupted iterations
+vazao   [  53% ] 088/100 VUs  1m03.9s/2m0s  10.00 iters/s
+
+running (1m05.0s), 091/100 VUs, 408 complete and 0 interrupted iterations
+vazao   [  54% ] 091/100 VUs  1m04.9s/2m0s  10.00 iters/s
+
+running (1m06.0s), 089/100 VUs, 420 complete and 0 interrupted iterations
+vazao   [  55% ] 089/100 VUs  1m05.9s/2m0s  10.00 iters/s
+
+running (1m07.0s), 089/100 VUs, 430 complete and 0 interrupted iterations
+vazao   [  56% ] 089/100 VUs  1m06.9s/2m0s  10.00 iters/s
+
+running (1m08.0s), 090/100 VUs, 439 complete and 0 interrupted iterations
+vazao   [  57% ] 090/100 VUs  1m07.9s/2m0s  10.00 iters/s
+
+running (1m09.0s), 091/100 VUs, 448 complete and 0 interrupted iterations
+vazao   [  57% ] 091/100 VUs  1m08.9s/2m0s  10.00 iters/s
+
+running (1m10.0s), 090/100 VUs, 459 complete and 0 interrupted iterations
+vazao   [  58% ] 090/100 VUs  1m09.9s/2m0s  10.00 iters/s
+
+running (1m11.0s), 090/100 VUs, 469 complete and 0 interrupted iterations
+vazao   [  59% ] 090/100 VUs  1m10.9s/2m0s  10.00 iters/s
+
+running (1m12.0s), 091/100 VUs, 478 complete and 0 interrupted iterations
+vazao   [  60% ] 091/100 VUs  1m11.9s/2m0s  10.00 iters/s
+
+running (1m13.0s), 092/100 VUs, 487 complete and 0 interrupted iterations
+vazao   [  61% ] 092/100 VUs  1m12.9s/2m0s  10.00 iters/s
+
+running (1m14.0s), 088/100 VUs, 501 complete and 0 interrupted iterations
+vazao   [  62% ] 088/100 VUs  1m13.9s/2m0s  10.00 iters/s
+
+running (1m15.0s), 084/100 VUs, 515 complete and 0 interrupted iterations
+vazao   [  62% ] 084/100 VUs  1m14.9s/2m0s  10.00 iters/s
+
+running (1m16.0s), 088/100 VUs, 521 complete and 0 interrupted iterations
+vazao   [  63% ] 088/100 VUs  1m15.9s/2m0s  10.00 iters/s
+
+running (1m17.0s), 089/100 VUs, 530 complete and 0 interrupted iterations
+vazao   [  64% ] 089/100 VUs  1m16.9s/2m0s  10.00 iters/s
+
+running (1m18.0s), 088/100 VUs, 541 complete and 0 interrupted iterations
+vazao   [  65% ] 088/100 VUs  1m17.9s/2m0s  10.00 iters/s
+
+running (1m19.0s), 089/100 VUs, 550 complete and 0 interrupted iterations
+vazao   [  66% ] 089/100 VUs  1m18.9s/2m0s  10.00 iters/s
+
+running (1m20.0s), 088/100 VUs, 561 complete and 0 interrupted iterations
+vazao   [  67% ] 088/100 VUs  1m19.9s/2m0s  10.00 iters/s
+
+running (1m21.0s), 093/100 VUs, 566 complete and 0 interrupted iterations
+vazao   [  67% ] 093/100 VUs  1m20.9s/2m0s  10.00 iters/s
+
+running (1m22.0s), 092/100 VUs, 577 complete and 0 interrupted iterations
+vazao   [  68% ] 092/100 VUs  1m21.9s/2m0s  10.00 iters/s
+
+running (1m23.0s), 091/100 VUs, 588 complete and 0 interrupted iterations
+vazao   [  69% ] 091/100 VUs  1m22.9s/2m0s  10.00 iters/s
+
+running (1m24.0s), 093/100 VUs, 596 complete and 0 interrupted iterations
+vazao   [  70% ] 093/100 VUs  1m23.9s/2m0s  10.00 iters/s
+
+running (1m25.0s), 090/100 VUs, 609 complete and 0 interrupted iterations
+vazao   [  71% ] 090/100 VUs  1m24.9s/2m0s  10.00 iters/s
+
+running (1m26.0s), 088/100 VUs, 621 complete and 0 interrupted iterations
+vazao   [  72% ] 088/100 VUs  1m25.9s/2m0s  10.00 iters/s
+
+running (1m27.0s), 093/100 VUs, 626 complete and 0 interrupted iterations
+vazao   [  72% ] 093/100 VUs  1m26.9s/2m0s  10.00 iters/s
+
+running (1m28.0s), 091/100 VUs, 638 complete and 0 interrupted iterations
+vazao   [  73% ] 091/100 VUs  1m27.9s/2m0s  10.00 iters/s
+
+running (1m29.0s), 091/100 VUs, 648 complete and 0 interrupted iterations
+vazao   [  74% ] 091/100 VUs  1m28.9s/2m0s  10.00 iters/s
+
+running (1m30.0s), 091/100 VUs, 658 complete and 0 interrupted iterations
+vazao   [  75% ] 091/100 VUs  1m29.9s/2m0s  10.00 iters/s
+
+running (1m31.0s), 089/100 VUs, 669 complete and 0 interrupted iterations
+vazao   [  76% ] 089/100 VUs  1m30.9s/2m0s  09.71 iters/s
+
+running (1m32.0s), 087/100 VUs, 681 complete and 0 interrupted iterations
+vazao   [  77% ] 087/100 VUs  1m31.9s/2m0s  09.36 iters/s
+
+running (1m33.0s), 090/100 VUs, 687 complete and 0 interrupted iterations
+vazao   [  77% ] 090/100 VUs  1m32.9s/2m0s  09.04 iters/s
+
+running (1m34.0s), 088/100 VUs, 698 complete and 0 interrupted iterations
+vazao   [  78% ] 088/100 VUs  1m33.9s/2m0s  08.70 iters/s
+
+running (1m35.0s), 084/100 VUs, 711 complete and 0 interrupted iterations
+vazao   [  79% ] 084/100 VUs  1m34.9s/2m0s  08.35 iters/s
+
+running (1m36.0s), 086/100 VUs, 717 complete and 0 interrupted iterations
+vazao   [  80% ] 086/100 VUs  1m35.9s/2m0s  08.02 iters/s
+
+running (1m37.0s), 083/100 VUs, 728 complete and 0 interrupted iterations
+vazao   [  81% ] 083/100 VUs  1m36.9s/2m0s  07.68 iters/s
+
+running (1m38.0s), 083/100 VUs, 735 complete and 0 interrupted iterations
+vazao   [  82% ] 083/100 VUs  1m37.9s/2m0s  07.37 iters/s
+
+running (1m39.0s), 082/100 VUs, 743 complete and 0 interrupted iterations
+vazao   [  82% ] 082/100 VUs  1m38.9s/2m0s  07.05 iters/s
+
+running (1m40.0s), 079/100 VUs, 754 complete and 0 interrupted iterations
+vazao   [  83% ] 079/100 VUs  1m40.0s/2m0s  06.66 iters/s
+
+running (1m41.0s), 070/100 VUs, 769 complete and 0 interrupted iterations
+vazao   [  84% ] 070/100 VUs  1m40.9s/2m0s  06.35 iters/s
+
+running (1m42.0s), 066/100 VUs, 779 complete and 0 interrupted iterations
+vazao   [  85% ] 066/100 VUs  1m41.9s/2m0s  06.03 iters/s
+
+running (1m43.0s), 068/100 VUs, 783 complete and 0 interrupted iterations
+vazao   [  86% ] 068/100 VUs  1m42.9s/2m0s  05.69 iters/s
+
+running (1m44.0s), 065/100 VUs, 791 complete and 0 interrupted iterations
+vazao   [  87% ] 065/100 VUs  1m43.9s/2m0s  05.39 iters/s
+
+running (1m45.0s), 060/100 VUs, 802 complete and 0 interrupted iterations
+vazao   [  87% ] 060/100 VUs  1m44.9s/2m0s  05.00 iters/s
+
+running (1m46.0s), 046/100 VUs, 820 complete and 0 interrupted iterations
+vazao   [  88% ] 046/100 VUs  1m45.9s/2m0s  04.73 iters/s
+
+running (1m47.0s), 042/100 VUs, 829 complete and 0 interrupted iterations
+vazao   [  89% ] 042/100 VUs  1m46.9s/2m0s  04.36 iters/s
+
+running (1m48.0s), 043/100 VUs, 832 complete and 0 interrupted iterations
+vazao   [  90% ] 043/100 VUs  1m47.9s/2m0s  04.04 iters/s
+
+running (1m49.0s), 045/100 VUs, 834 complete and 0 interrupted iterations
+vazao   [  91% ] 045/100 VUs  1m48.9s/2m0s  03.70 iters/s
+
+running (1m50.0s), 044/100 VUs, 839 complete and 0 interrupted iterations
+vazao   [  92% ] 044/100 VUs  1m49.9s/2m0s  03.32 iters/s
+
+running (1m51.0s), 031/100 VUs, 855 complete and 0 interrupted iterations
+vazao   [  92% ] 031/100 VUs  1m50.9s/2m0s  03.00 iters/s
+
+running (1m52.0s), 028/100 VUs, 861 complete and 0 interrupted iterations
+vazao   [  93% ] 028/100 VUs  1m51.9s/2m0s  02.65 iters/s
+
+running (1m53.0s), 022/100 VUs, 869 complete and 0 interrupted iterations
+vazao   [  94% ] 022/100 VUs  1m52.9s/2m0s  02.38 iters/s
+
+running (1m54.0s), 017/100 VUs, 876 complete and 0 interrupted iterations
+vazao   [  95% ] 017/100 VUs  1m53.9s/2m0s  02.08 iters/s
+
+running (1m55.0s), 017/100 VUs, 878 complete and 0 interrupted iterations
+vazao   [  96% ] 017/100 VUs  1m54.9s/2m0s  01.73 iters/s
+
+running (1m56.0s), 018/100 VUs, 879 complete and 0 interrupted iterations
+vazao   [  97% ] 018/100 VUs  1m55.9s/2m0s  01.28 iters/s
+
+running (1m57.0s), 014/100 VUs, 884 complete and 0 interrupted iterations
+vazao   [  97% ] 014/100 VUs  1m56.9s/2m0s  00.99 iters/s
+
+running (1m58.0s), 012/100 VUs, 887 complete and 0 interrupted iterations
+vazao   [  98% ] 012/100 VUs  1m57.9s/2m0s  00.41 iters/s
+
+running (1m59.0s), 010/100 VUs, 889 complete and 0 interrupted iterations
+vazao   [  99% ] 010/100 VUs  1m58.9s/2m0s  00.41 iters/s
+
+running (2m00.0s), 006/100 VUs, 893 complete and 0 interrupted iterations
+vazao   [ 100% ] 006/100 VUs  1m59.9s/2m0s  00.41 iters/s
+
+running (2m01.0s), 004/100 VUs, 895 complete and 0 interrupted iterations
+vazao ↓ [ 100% ] 006/100 VUs  2m0s  00.41 iters/s
+
+running (2m02.0s), 003/100 VUs, 896 complete and 0 interrupted iterations
+vazao ↓ [ 100% ] 006/100 VUs  2m0s  00.41 iters/s
+
+running (2m03.0s), 002/100 VUs, 897 complete and 0 interrupted iterations
+vazao ↓ [ 100% ] 006/100 VUs  2m0s  00.41 iters/s
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate>0.99' rate=86.12%
+
+    http_req_duration
+    ✓ 'avg<400' avg=327.16ms
+
+      {rota:GET /orders}
+      ✓ 'avg<400' avg=78.37ms
+
+      {rota:GET /products}
+      ✗ 'avg<400' avg=622.92ms
+
+      {rota:GET /search/products}
+      ✗ 'avg<400' avg=1.39s
+
+      {rota:POST /auth/login}
+      ✓ 'avg<400' avg=44.42ms
+
+      {rota:POST /auth/register}
+      ✓ 'avg<400' avg=58.88ms
+
+      {rota:POST /cart/items}
+      ✓ 'avg<400' avg=15.19ms
+
+      {rota:POST /orders}
+      ✓ 'avg<400' avg=75.73ms
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=15.85%
+
+      {rota:GET /orders}
+      ✗ 'rate<0.01' rate=23.13%
+
+      {rota:GET /products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {rota:GET /search/products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {rota:POST /auth/login}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {rota:POST /auth/register}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {rota:POST /cart/items}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {rota:POST /orders}
+      ✗ 'rate<0.01' rate=87.87%
+
+    sucesso_checkout
+    ✗ 'rate>0.99' rate=12.12%
+
+    tempo_pesquisa
+    ✗ 'avg<400' avg=1.39s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 7194   58.181065/s
+    checks_succeeded...: 86.12% 6196 out of 7194
+    checks_failed......: 13.87% 998 out of 7194
+
+    ✓ login: status 200
+    ✓ produto: status 201
+    ✓ vitrine: status 200
+    ✓ pesquisa: status 200
+    ✓ pesquisa: encontrou produtos
+    ✓ cadastro: status 201
+    ✓ carrinho: status 201
+    ✗ pedido: status 201
+      ↳  12% — ✓ 109 / ✗ 790
+    ✗ meus pedidos: status 200
+      ↳  76% — ✓ 691 / ✗ 208
+
+    CUSTOM
+    pedidos_gerados...................: 109    0.881531/s
+    sucesso_checkout..................: 12.12% 109 out of 899
+    tempo_pesquisa....................: avg=1.39s    min=50.71ms med=2.01s    max=2.26s    p(90)=2.04s    p(95)=2.06s   
+
+    HTTP
+    http_req_duration.................: avg=327.16ms min=504.8µs med=61.34ms  max=2.26s    p(90)=914.16ms p(95)=2.01s   
+      { expected_response:true }......: avg=374.52ms min=504.8µs med=60.28ms  max=2.26s    p(90)=2s       p(95)=2.02s   
+      { rota:GET /orders }............: avg=78.37ms  min=50.2ms  med=64.42ms  max=471.95ms p(90)=112.91ms p(95)=156.39ms
+      { rota:GET /products }..........: avg=622.92ms min=50.31ms med=804.49ms max=1.16s    p(90)=844.62ms p(95)=870.04ms
+      { rota:GET /search/products }...: avg=1.39s    min=50.71ms med=2.01s    max=2.26s    p(90)=2.04s    p(95)=2.06s   
+      { rota:POST /auth/login }.......: avg=44.42ms  min=16.25ms med=26.56ms  max=359.69ms p(90)=85.98ms  p(95)=138.73ms
+      { rota:POST /auth/register }....: avg=58.88ms  min=16.44ms med=30.5ms   max=759.98ms p(90)=121ms    p(95)=198.48ms
+      { rota:POST /cart/items }.......: avg=15.19ms  min=504.8µs med=2.81ms   max=312.97ms p(90)=36.3ms   p(95)=60.66ms 
+      { rota:POST /orders }...........: avg=75.73ms  min=50ms    med=62.36ms  max=456.12ms p(90)=101.98ms p(95)=138.74ms
+    http_req_failed...................: 15.85% 998 out of 6295
+      { rota:GET /orders }............: 23.13% 208 out of 899
+      { rota:GET /products }..........: 0.00%  0 out of 899
+      { rota:GET /search/products }...: 0.00%  0 out of 899
+      { rota:POST /auth/login }.......: 0.00%  0 out of 900
+      { rota:POST /auth/register }....: 0.00%  0 out of 899
+      { rota:POST /cart/items }.......: 0.00%  0 out of 899
+      { rota:POST /orders }...........: 87.87% 790 out of 899
+    http_reqs.........................: 6295   50.910454/s
+
+    EXECUTION
+    iteration_duration................: avg=8.29s    min=4.98s   med=8.63s    max=11s      p(90)=9.66s    p(95)=9.89s   
+    iterations........................: 899    7.270611/s
+    vus...............................: 2      min=0           max=93 
+    vus_max...........................: 100    min=100         max=100
+
+    NETWORK
+    data_received.....................: 6.9 MB 56 kB/s
+    data_sent.........................: 1.4 MB 11 kB/s
+
+
+
+
+running (2m03.6s), 000/100 VUs, 899 complete and 0 interrupted iterations
+vazao ✓ [ 100% ] 000/100 VUs  2m0s  00.41 iters/s
