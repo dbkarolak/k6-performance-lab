@@ -208,7 +208,7 @@ k6-performance-lab/
 ## Resultados: endpoints fora do SLO
 
 Os relatórios completos estão em `relatorios/` (`porVazao.html`, `porUsuarios.html` e as saídas do
-terminal em `.txt`). Os prints dos dashboards estão em `evidencias/prints/`.
+terminal em `.txt`). Os prints dos dashboards estão em `evidencias/prints/`. O documento com as evidências do bônus está em [`evidencias/Evidencias endpoints fora do SLO.pdf`](evidencias/Evidencias%20endpoints%20fora%20do%20SLO.pdf).
 
 **Modelo aberto (`porVazao`, 50,9 req/s de média e ~60 req/s no platô):** 4 endpoints violaram o SLO.
 
