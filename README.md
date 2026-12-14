@@ -201,24 +201,25 @@ k6-performance-lab/
 
 ## Resultados: endpoints fora do SLO
 
-Os relatórios completos estão em `relatorios/` (`porVazao.html`, `porUsuarios.html` e as saídas
-do terminal em `.txt`).
+Os relatórios completos estão em `relatorios/` (`porVazao.html`, `porUsuarios.html` e as saídas do
+terminal em `.txt`). Os prints dos dashboards estão em `evidencias/prints/`.
 
-**Modelo aberto (`porVazao`, ~51 req/s de média e ~60 req/s no platô):** 4 endpoints violaram o SLO.
-Os valores abaixo são as faixas observadas nas execuções realizadas:
+**Modelo aberto (`porVazao`, 50,9 req/s de média e ~60 req/s no platô):** 4 endpoints violaram o SLO.
 
 | Endpoint | Problema | Valor medido | SLO |
 |---|---|---|---|
-| `GET /search/products` | Latência | média entre 1,26 s e 1,37 s (mediana 2 s) | média até 400 ms |
-| `GET /products` | Latência | média entre 596 ms e 615 ms (mediana ~800 ms) | média até 400 ms |
-| `POST /orders` | Erros HTTP 503 | entre 88% e 91% das requisições | até 1% |
-| `GET /orders` | Erros HTTP 503 | entre 22% e 26% das requisições | até 1% |
+| `GET /search/products` | Latência | média de 1,39 s (mediana 2,01 s) | média até 400 ms |
+| `GET /products` | Latência | média de 622,92 ms (mediana 804,49 ms) | média até 400 ms |
+| `POST /orders` | Taxa de erros | 87,87% (790 de 899) | até 1% |
+| `GET /orders` | Taxa de erros | 23,13% (208 de 899) | até 1% |
 
-**Modelo fechado (`porUsuarios`, ~17 req/s):** só o `POST /orders` violou o SLO (cerca de 86% de erros).
-A pesquisa e a listagem ficaram em torno de 63 ms.
+**Modelo fechado (`porUsuarios`, 16,9 req/s):** só o `POST /orders` violou o SLO (86,39% de erros,
+254 de 294). A pesquisa (62,71 ms) e a listagem (63,78 ms) ficaram dentro do SLO, e o `GET /orders`
+teve 0,34% de erros.
 
-Todos os erros são HTTP 503 retornados pela API. Nenhum erro 4xx ocorreu, ou seja, as falhas não foram
-causadas por requisições inválidas do teste. A latência e os erros aumentam quando a vazão total passa de
-certos patamares, o que mostra que a degradação é causada pela carga.
+As falhas aconteceram apenas nos endpoints de pedidos: cadastro, login e carrinho tiveram 0% de falhas
+nas duas execuções, então o token e o carrinho enviados eram válidos. O código da API
+(`src/utils/performance.js`) responde HTTP 503 ("Falha temporária ao processar a solicitação") de
+acordo com a vazão recebida, o que explica por que erros e latência aumentam com a carga.
 
 ---
