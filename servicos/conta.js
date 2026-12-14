@@ -9,7 +9,7 @@ export function cadastrar(cliente) {
     headers: JSON_HEADERS,
     tags: { rota: 'POST /auth/register' },
   });
-  check(res, { 'cadastro: status 201': (r) => r.status === 201 });
+    return check(res, { 'cadastro: status 201': (r) => r.status === 201 });
 }
 
 export function entrar(email, password) {
