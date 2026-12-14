@@ -111,7 +111,7 @@ A API fica em `http://localhost:3000` e guarda os dados em memória. Reinicie a 
 
 ### 2. Terminal 2: rodar os testes (na pasta deste projeto)
 
-# Confere se a API está no ar (deve responder status: ok)
+#### Confere se a API está no ar (deve responder status: ok)
 Invoke-RestMethod http://localhost:3000/status
 
 ```bash
