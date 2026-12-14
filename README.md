@@ -98,7 +98,7 @@ Todos os checks devem passar (`checks_succeeded: 100.00%`).
 
 ## Como executar
 
-### 1. Subir a API
+### 1. Terminal 1: subir a API
 
 ```bash
 git clone https://github.com/tiagotaq/ecommerce_performance_lab_api.git
@@ -109,7 +109,10 @@ npm start
 
 A API fica em `http://localhost:3000` e guarda os dados em memória. Reinicie a API antes de cada execução.
 
-### 2. Rodar os testes (na pasta deste projeto)
+### 2. Terminal 2: rodar os testes (na pasta deste projeto)
+
+# Confere se a API está no ar (deve responder status: ok)
+Invoke-RestMethod http://localhost:3000/status
 
 ```bash
 # Smoke test (1 VU, 2 iterações) para validar o script
