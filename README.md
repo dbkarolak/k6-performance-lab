@@ -111,10 +111,10 @@ A API fica em `http://localhost:3000` e guarda os dados em memória. Reinicie a 
 
 ### 2. Terminal 2: rodar os testes (na pasta deste projeto)
 
-#### Confere se a API está no ar (deve responder status: ok)
+```powershell
+# Confere se a API está no ar (deve responder status: ok)
 Invoke-RestMethod http://localhost:3000/status
 
-```bash
 # Smoke test (1 VU, 2 iterações) para validar o script
 k6 run --vus 1 --iterations 2 simulacoes/porUsuarios.js
 
@@ -194,12 +194,15 @@ k6-performance-lab/
 | **Reaproveitamento de dados de outra request** | `suporte/cliente.js`, função `percorrerLoja()` | O token devolvido pelo login (`entrar()`) é reaproveitado no header `Authorization: Bearer` do carrinho e dos pedidos. O `produtoId` criado no `setup()` é reaproveitado no carrinho. |
 | **Variáveis de ambiente** | `config/variaveis.js` | `BASE_URL`, `ADMIN_EMAIL`, `ADMIN_SENHA`, `VUS` e `TAXA` são lidos de `__ENV`, com valor padrão, e importados pelos demais módulos. |
 | **Massa de dados externa com SharedArray (Data Driven Test)** | `massa/termos.json`, lido em `suporte/cliente.js` | O arquivo é carregado uma única vez com `new SharedArray(...)` e compartilhado entre os VUs. A cada jornada é sorteado um termo de busca e uma categoria. |
-| **Função setup** | `setup()` em `simulacoes/porUsuarios.js` e `simulacoes/porVazao.js`, que chama `prepararLoja()` em `suporte/cliente.js` | Roda uma vez antes da carga: faz login e cria um produto com estoque de 1.000.000 (evita erros 409 de estoque causados pelo próprio teste). O retorno `{ produtoId }` chega a cada iteração. |
+| **Função setup** | `setup()` em `simulacoes/porUsuarios.js` e `simulacoes/porVazao.js`, que chama `prepararLoja()` em `suporte/cliente.js` | Roda uma vez antes da carga: faz login e cria um produto com estoque de 1.000.000 (evita erros 409 de estoque causados pelo próprio teste). O retorno `{ produtoId }` chega a cada iteração. Se o login do admin ou a criação do produto falharem, o setup interrompe o teste com uma mensagem clara. |
 | **Métricas customizadas** | `indicadores/negocio.js` | Trend `tempo_pesquisa` (duração das pesquisas, alimentada em `vitrine.js`), Rate `sucesso_checkout` (% de pedidos fechados) e Counter `pedidos_gerados` (total de pedidos), alimentadas em `checkout.js`. |
 | **Modelo fechado (usuários virtuais)** | `simulacoes/porUsuarios.js` | Executor `ramping-vus`, com até 20 VUs simultâneos. Cada VU só inicia uma nova jornada quando termina a anterior. |
 | **Modelo aberto (throughput)** | `simulacoes/porVazao.js` | Executor `ramping-arrival-rate`, com até 10 jornadas iniciadas por segundo (`timeUnit: '1s'`), 100 VUs pré-alocados e máximo de 200. A taxa é mantida mesmo que a API fique lenta. |
 | **Modularização** | Todas as pastas | `config` (configuração), `servicos` (uma função por endpoint), `suporte` (jornada e dados), `indicadores` (métricas), `massa` (dados) e `simulacoes` (modelos de carga). As duas simulações reaproveitam a mesma jornada de `suporte/cliente.js`. |
 
+> Os thresholds usam `<400` e `<0.01`, um pouco mais rígidos que o SLO (até 400 ms e até 1%).
+> A diferença só mudaria o resultado se uma média ficasse exatamente em 400 ms ou uma taxa
+> exatamente em 1%, o que não aconteceu em nenhuma execução.
 ---
 
 ## Resultados: endpoints fora do SLO
