@@ -12,7 +12,7 @@ export function colocarNoCarrinho(token, productId) {
     headers: cabecalhos(token),
     tags: { rota: 'POST /cart/items' },
   });
-    return check(res, { 'carrinho: status 201': (r) => r.status === 201 });
+  return check(res, { 'carrinho: status 201': (r) => r.status === 201 });
 }
 
 export function fecharPedido(token) {
