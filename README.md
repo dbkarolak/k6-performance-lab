@@ -89,7 +89,8 @@ Para atualizar o k6 no futuro: `winget upgrade k6 --source winget`.
 Com a API rodando (veja abaixo), execute o smoke test na pasta deste projeto:
 
 ```powershell
-cd D:\Git\k6-performance-lab
+git clone https://github.com/dbkarolak/k6-performance-lab.git
+cd k6-performance-lab
 k6 run --vus 1 --iterations 2 simulacoes/porUsuarios.js
 ```
 
